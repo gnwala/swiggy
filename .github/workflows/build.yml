@@ -61,7 +61,7 @@ jobs:
              --name swiggy \
             --region us-east-1 \
             --nodegroup-name standard-workers \
-            --node-type t2.medium \
+            --node-type c7i-flex.large \
             --nodes 1 \
             --nodes-min 1 \
             --nodes-max 1 \
